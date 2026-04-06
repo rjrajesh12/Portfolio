@@ -1,0 +1,112 @@
+/* Section Background */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+body{
+  background: radial-gradient(circle at left, #2a0f4d, #020617);
+  color:white;
+}
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 80px;
+}
+
+.logo{
+  color:#00e0ff;
+  font-weight:600;
+  font-size: 30px;
+}
+.logo a{
+  color:#00e0ff;
+  font-weight:600;
+  font-size: 30px;
+  list-style: none; 
+  text-decoration: none;  
+}
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:30px;
+  align-items:center;
+  cursor: pointer;
+}
+
+.nav-links li a {
+  cursor:pointer;
+  color:#ccc;
+  list-style: none; 
+  text-decoration: none;
+}
+
+
+.contact-btn{
+  background:linear-gradient(45deg,#6c63ff,#00e0ff);
+  padding:6px 12px;
+  border-radius:6px;
+  color:white;
+}
+.about{
+  min-height:100vh;
+  padding:100px 20px;
+  text-align:center;
+  background: radial-gradient(circle at left, #2a0f4d, #020617);
+  color:white;
+}
+
+/* Heading */
+.about h2{
+  font-size:40px;
+  font-weight:600;
+}
+
+/* Underline */
+.underline{
+  width:60px;
+  height:4px;
+  margin:10px auto 40px;
+  border-radius:5px;
+  background:linear-gradient(45deg,#6c63ff,#00e0ff);
+}
+
+/* Glass Card */
+.about-card{
+  max-width:800px;
+  margin:auto;
+  padding:40px;
+  border-radius:20px;
+
+  background: rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Text */
+.about-card p{
+  color:#cbd5e1;
+  line-height:1.8;
+  margin-bottom:20px;
+}
+
+.about-card b{
+  color:white;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .about h2{
+    font-size:30px;
+  }
+
+  .about-card{
+    padding:25px;
+  }
+}
